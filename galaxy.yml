@@ -14,5 +14,8 @@ tags:
 repository: https://github.com/stkatze/my_own_collection
 documentation: https://github.com/stkatze/my_own_collection/blob/main/README.md
 homepage: https://github.com/stkatze/my_own_collection
-issues: https://github.com/stkatze/my_own_collection/issues
-build_ignore: []
+build_ignore:
+  - distr
+  - .git
+  - tests/output
+  - '*.tar.gz'
